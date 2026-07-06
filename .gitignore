@@ -1,0 +1,9 @@
+# Dependências
+node_modules
+
+# Build de produção
+dist
+
+# Logs e arquivos de sistema
+npm-debug.log*
+.DS_Store

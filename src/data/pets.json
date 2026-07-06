@@ -1,0 +1,206 @@
+[
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "emoji": "🐱",
+    "color": "#eab308",
+    "birthDate": "2026-03-08",
+    "sex": "Fêmea",
+    "coat": "Branca e dourada",
+    "weightKg": 1.8,
+    "vaccines": [
+      {
+        "id": 1,
+        "name": "Vermífugo (1ª dose)",
+        "type": "vermifugo",
+        "info": "Vermífugo: controle de parasitas intestinais, com reforços periódicos durante o primeiro ano.",
+        "dueDate": "2026-04-07",
+        "appliedDate": "2026-04-07"
+      },
+      {
+        "id": 2,
+        "name": "Vermífugo (2ª dose)",
+        "type": "vermifugo",
+        "info": "Reforço do vermífugo para completar o protocolo inicial do filhote.",
+        "dueDate": "2026-04-22",
+        "appliedDate": "2026-04-23"
+      },
+      {
+        "id": 3,
+        "name": "V4 (1ª dose)",
+        "type": "vacina",
+        "info": "Vacina quádrupla felina (V4): protege contra panleucopenia, rinotraqueíte, calicivirose e clamidiose.",
+        "dueDate": "2026-05-07",
+        "appliedDate": "2026-05-09"
+      },
+      {
+        "id": 4,
+        "name": "V4 (2ª dose)",
+        "type": "vacina",
+        "info": "Segunda dose da vacina quádrupla felina, reforço do esquema inicial.",
+        "dueDate": "2026-05-30",
+        "appliedDate": "2026-05-30"
+      },
+      {
+        "id": 5,
+        "name": "V4 (3ª dose)",
+        "type": "vacina",
+        "info": "Terceira dose da vacina quádrupla felina, que encerra o esquema inicial do filhote.",
+        "dueDate": "2026-06-20",
+        "appliedDate": "2026-06-21"
+      },
+      {
+        "id": 6,
+        "name": "Antirrábica",
+        "type": "vacina",
+        "info": "Vacina antirrábica: protege contra o vírus da raiva e costuma ser exigida para viagens e procedimentos.",
+        "dueDate": "2026-07-12",
+        "appliedDate": null
+      },
+      {
+        "id": 7,
+        "name": "Vermífugo (reforço)",
+        "type": "vermifugo",
+        "info": "Reforço trimestral do vermífugo indicado pelo veterinário.",
+        "dueDate": "2026-10-08",
+        "appliedDate": null
+      }
+    ]
+  },
+  {
+    "id": "nova",
+    "name": "Nova",
+    "emoji": "🐈",
+    "color": "#f59e0b",
+    "birthDate": "2026-03-08",
+    "sex": "Fêmea",
+    "coat": "Rajada",
+    "weightKg": 1.6,
+    "vaccines": [
+      {
+        "id": 1,
+        "name": "Vermífugo (1ª dose)",
+        "type": "vermifugo",
+        "info": "Vermífugo: controle de parasitas intestinais, com reforços periódicos durante o primeiro ano.",
+        "dueDate": "2026-04-07",
+        "appliedDate": "2026-04-07"
+      },
+      {
+        "id": 2,
+        "name": "Vermífugo (2ª dose)",
+        "type": "vermifugo",
+        "info": "Reforço do vermífugo para completar o protocolo inicial do filhote.",
+        "dueDate": "2026-04-22",
+        "appliedDate": "2026-04-23"
+      },
+      {
+        "id": 3,
+        "name": "V4 (1ª dose)",
+        "type": "vacina",
+        "info": "Vacina quádrupla felina (V4): protege contra panleucopenia, rinotraqueíte, calicivirose e clamidiose.",
+        "dueDate": "2026-05-07",
+        "appliedDate": "2026-05-09"
+      },
+      {
+        "id": 4,
+        "name": "V4 (2ª dose)",
+        "type": "vacina",
+        "info": "Segunda dose da vacina quádrupla felina, reforço do esquema inicial.",
+        "dueDate": "2026-05-30",
+        "appliedDate": "2026-05-31"
+      },
+      {
+        "id": 5,
+        "name": "V4 (3ª dose)",
+        "type": "vacina",
+        "info": "Terceira dose da vacina quádrupla felina, que encerra o esquema inicial do filhote.",
+        "dueDate": "2026-06-20",
+        "appliedDate": "2026-06-22"
+      },
+      {
+        "id": 6,
+        "name": "Antirrábica",
+        "type": "vacina",
+        "info": "Vacina antirrábica: protege contra o vírus da raiva e costuma ser exigida para viagens e procedimentos.",
+        "dueDate": "2026-07-09",
+        "appliedDate": null
+      },
+      {
+        "id": 7,
+        "name": "Vermífugo (reforço)",
+        "type": "vermifugo",
+        "info": "Reforço trimestral do vermífugo indicado pelo veterinário.",
+        "dueDate": "2026-10-08",
+        "appliedDate": null
+      }
+    ]
+  },
+  {
+    "id": "orion",
+    "name": "Órion",
+    "emoji": "🐈",
+    "color": "#3b82f6",
+    "birthDate": "2026-03-08",
+    "sex": "Macho",
+    "coat": "Branco",
+    "weightKg": 2.2,
+    "vaccines": [
+      {
+        "id": 1,
+        "name": "Vermífugo (1ª dose)",
+        "type": "vermifugo",
+        "info": "Vermífugo: controle de parasitas intestinais, com reforços periódicos durante o primeiro ano.",
+        "dueDate": "2026-04-07",
+        "appliedDate": "2026-04-07"
+      },
+      {
+        "id": 2,
+        "name": "Vermífugo (2ª dose)",
+        "type": "vermifugo",
+        "info": "Reforço do vermífugo para completar o protocolo inicial do filhote.",
+        "dueDate": "2026-04-22",
+        "appliedDate": "2026-04-24"
+      },
+      {
+        "id": 3,
+        "name": "V4 (1ª dose)",
+        "type": "vacina",
+        "info": "Vacina quádrupla felina (V4): protege contra panleucopenia, rinotraqueíte, calicivirose e clamidiose.",
+        "dueDate": "2026-05-07",
+        "appliedDate": "2026-05-09"
+      },
+      {
+        "id": 4,
+        "name": "V4 (2ª dose)",
+        "type": "vacina",
+        "info": "Segunda dose da vacina quádrupla felina, reforço do esquema inicial.",
+        "dueDate": "2026-05-30",
+        "appliedDate": "2026-05-30"
+      },
+      {
+        "id": 5,
+        "name": "V4 (3ª dose)",
+        "type": "vacina",
+        "info": "Terceira dose da vacina quádrupla felina, que encerra o esquema inicial do filhote.",
+        "dueDate": "2026-06-20",
+        "appliedDate": "2026-06-21"
+      },
+      {
+        "id": 6,
+        "name": "Antirrábica",
+        "type": "vacina",
+        "info": "Vacina antirrábica: protege contra o vírus da raiva e costuma ser exigida para viagens e procedimentos.",
+        "dueDate": "2026-07-13",
+        "appliedDate": null
+      },
+      {
+        "id": 7,
+        "name": "Vermífugo (reforço)",
+        "type": "vermifugo",
+        "info": "Reforço trimestral do vermífugo indicado pelo veterinário.",
+        "dueDate": "2026-10-08",
+        "appliedDate": null
+      }
+    ]
+  }
+]
